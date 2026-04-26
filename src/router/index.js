@@ -9,6 +9,12 @@ const routes = [
   },
 
   {
+    path: "/contacts/add",
+    name: "contact.add",
+    component: () => import("@/views/ContactAdd.vue"), //Tạo trang thêm liên hệ
+  },
+
+  {
     path: "/:pathMatch(.*)*",
     name: "notfound",
     component: () => import("@/views/NotFound.vue"),
